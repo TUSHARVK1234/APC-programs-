@@ -1,0 +1,11 @@
+stud1={"name":"omkar","age":21,"roll.no":22,"college":"dypcet"}
+print(stud1)
+print(stud1["name"])
+print("values: ",stud1.values())
+print("keys: ",stud1.keys())
+stud1.update(city="latur",grade="A")
+print("\n updated dictionary is : ",stud1)
+stud1.pop("age")
+print(stud1.popitem())
+print(stud1.items())
+print(dict.fromkeys(stud1))

@@ -1,0 +1,7 @@
+tup1=tuple(input("enter the elements to be entered in tuple : ").split())
+print("Elements in tuple are: ",tup1,"\n","the datatype of tup1 is : " , type(tup1))
+list1=list(tup1)
+print("the tup1 datatype tuple is converted into: ",type(list1))
+n=input("enter the element to count in tup1: ")
+print("no of times" , n,  "is in tup1 : ", tup1.count(n))
+print("the no of elements in tup1 are: ", tup1.len())

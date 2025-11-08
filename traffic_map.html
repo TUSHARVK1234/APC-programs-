@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_3acf98c3dea28a2f45f421560fd44a80 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_3acf98c3dea28a2f45f421560fd44a80" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_3acf98c3dea28a2f45f421560fd44a80 = L.map(
+                "map_3acf98c3dea28a2f45f421560fd44a80",
+                {
+                    center: [19.076, 72.8777],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+
+            
+
+        
+    
+            var tile_layer_4bda8582a6cb2d6d5bbd589507dca57c = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4bda8582a6cb2d6d5bbd589507dca57c.addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var circle_marker_0ffe593eea8367781fd6ffe465801b30 = L.circleMarker(
+                [19.076, 72.8777],
+                {"bubblingMouseEvents": true, "color": "#ecc94b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ecc94b", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_87910b181175813360eb5df984c15e23 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_14b53baef57df0cd849e2d3effef386d = $(`<div id="html_14b53baef57df0cd849e2d3effef386d" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Mumbai</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 47.4%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 10 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 19 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_87910b181175813360eb5df984c15e23.setContent(html_14b53baef57df0cd849e2d3effef386d);
+            
+        
+
+        circle_marker_0ffe593eea8367781fd6ffe465801b30.bindPopup(popup_87910b181175813360eb5df984c15e23)
+        ;
+
+        
+    
+    
+            var marker_40510390d31a8bc0b549918c1d443a1d = L.marker(
+                [19.076, 72.8777],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_3d6080d219ef0bb991a9431e05e6dea8 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #ecc94b;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Mumbai: 47.4%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_40510390d31a8bc0b549918c1d443a1d.setIcon(div_icon_3d6080d219ef0bb991a9431e05e6dea8);
+            
+    
+            var circle_marker_be459dc4eca3b1d7f254956e052f787d = L.circleMarker(
+                [28.6139, 77.209],
+                {"bubblingMouseEvents": true, "color": "#48bb78", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#48bb78", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_2d06b5b25863fa21230ab801a4aad59c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d68d1b7791a6d2bc60a23947d9c3a028 = $(`<div id="html_d68d1b7791a6d2bc60a23947d9c3a028" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Delhi</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 8.0%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 23 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 25 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_2d06b5b25863fa21230ab801a4aad59c.setContent(html_d68d1b7791a6d2bc60a23947d9c3a028);
+            
+        
+
+        circle_marker_be459dc4eca3b1d7f254956e052f787d.bindPopup(popup_2d06b5b25863fa21230ab801a4aad59c)
+        ;
+
+        
+    
+    
+            var marker_4b4679791d7b48866d3997f9addb6ff1 = L.marker(
+                [28.6139, 77.209],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_6bdc116ba25650644f651540bee96f20 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #48bb78;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Delhi: 8.0%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_4b4679791d7b48866d3997f9addb6ff1.setIcon(div_icon_6bdc116ba25650644f651540bee96f20);
+            
+    
+            var circle_marker_56caeb4335259f0498dd39f2d9a12595 = L.circleMarker(
+                [12.9716, 77.5946],
+                {"bubblingMouseEvents": true, "color": "#48bb78", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#48bb78", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_eb02a51d063195cdd0b3bb8e3f17b00d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3bba68a6b711f87b5d50a049d8c02efd = $(`<div id="html_3bba68a6b711f87b5d50a049d8c02efd" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Bengaluru</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 26.9%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 19 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 26 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_eb02a51d063195cdd0b3bb8e3f17b00d.setContent(html_3bba68a6b711f87b5d50a049d8c02efd);
+            
+        
+
+        circle_marker_56caeb4335259f0498dd39f2d9a12595.bindPopup(popup_eb02a51d063195cdd0b3bb8e3f17b00d)
+        ;
+
+        
+    
+    
+            var marker_8bd03e4732406ed85a10e6c12deaf5c8 = L.marker(
+                [12.9716, 77.5946],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_15fab46f597a9c6ea05f57a7aaaaec23 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #48bb78;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Bengaluru: 26.9%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_8bd03e4732406ed85a10e6c12deaf5c8.setIcon(div_icon_15fab46f597a9c6ea05f57a7aaaaec23);
+            
+    
+            var circle_marker_2b4106bc2589a3a7b85ca0c0bd8d69ef = L.circleMarker(
+                [13.0827, 80.2707],
+                {"bubblingMouseEvents": true, "color": "#ecc94b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ecc94b", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_a3a2c93ca36c711fd19cffbfa55ead0d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_58e209f360c08570611e0707cbe16f83 = $(`<div id="html_58e209f360c08570611e0707cbe16f83" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Chennai</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 37.5%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 15 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 24 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_a3a2c93ca36c711fd19cffbfa55ead0d.setContent(html_58e209f360c08570611e0707cbe16f83);
+            
+        
+
+        circle_marker_2b4106bc2589a3a7b85ca0c0bd8d69ef.bindPopup(popup_a3a2c93ca36c711fd19cffbfa55ead0d)
+        ;
+
+        
+    
+    
+            var marker_6bba71a2efc76e40095bffece885b989 = L.marker(
+                [13.0827, 80.2707],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_120ff483a2cac303ba01e6daad2907ff = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #ecc94b;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Chennai: 37.5%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_6bba71a2efc76e40095bffece885b989.setIcon(div_icon_120ff483a2cac303ba01e6daad2907ff);
+            
+    
+            var circle_marker_ff28d502a576569ee3e585ef2325b97a = L.circleMarker(
+                [18.5204, 73.8567],
+                {"bubblingMouseEvents": true, "color": "#48bb78", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#48bb78", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_c07362293f9f73c3c989e8d3d0285111 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_21b1db334ed1d2269c473e64b28df835 = $(`<div id="html_21b1db334ed1d2269c473e64b28df835" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Pune</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 20.0%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 12 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 15 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_c07362293f9f73c3c989e8d3d0285111.setContent(html_21b1db334ed1d2269c473e64b28df835);
+            
+        
+
+        circle_marker_ff28d502a576569ee3e585ef2325b97a.bindPopup(popup_c07362293f9f73c3c989e8d3d0285111)
+        ;
+
+        
+    
+    
+            var marker_cc8d2429315d59a545276fca43e58a6f = L.marker(
+                [18.5204, 73.8567],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_0adcaa265e80e32d7f6bee19220a7545 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #48bb78;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Pune: 20.0%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_cc8d2429315d59a545276fca43e58a6f.setIcon(div_icon_0adcaa265e80e32d7f6bee19220a7545);
+            
+    
+            var circle_marker_2d2680a2190454219d35c649c4d4a708 = L.circleMarker(
+                [17.385, 78.4867],
+                {"bubblingMouseEvents": true, "color": "#ecc94b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ecc94b", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_d2086720938c2f7d8fec94cc5c028926 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e3f42c24084bba9d70708207638643e3 = $(`<div id="html_e3f42c24084bba9d70708207638643e3" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Hyderabad</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 32.1%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 19 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 28 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_d2086720938c2f7d8fec94cc5c028926.setContent(html_e3f42c24084bba9d70708207638643e3);
+            
+        
+
+        circle_marker_2d2680a2190454219d35c649c4d4a708.bindPopup(popup_d2086720938c2f7d8fec94cc5c028926)
+        ;
+
+        
+    
+    
+            var marker_1b3bdd50161263f651613be73f74bf74 = L.marker(
+                [17.385, 78.4867],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_8a7932a68d879aa00d0af158be9969fd = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #ecc94b;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Hyderabad: 32.1%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_1b3bdd50161263f651613be73f74bf74.setIcon(div_icon_8a7932a68d879aa00d0af158be9969fd);
+            
+    
+            var circle_marker_a20cb5410a57d9af41c15173408cc73c = L.circleMarker(
+                [22.5726, 88.3639],
+                {"bubblingMouseEvents": true, "color": "#ecc94b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ecc94b", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_4859a74d8abb655e344604bb5bf888aa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_396fb3252515ca519aa6ec1ef9770136 = $(`<div id="html_396fb3252515ca519aa6ec1ef9770136" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Kolkata</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 31.8%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 15 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 22 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_4859a74d8abb655e344604bb5bf888aa.setContent(html_396fb3252515ca519aa6ec1ef9770136);
+            
+        
+
+        circle_marker_a20cb5410a57d9af41c15173408cc73c.bindPopup(popup_4859a74d8abb655e344604bb5bf888aa)
+        ;
+
+        
+    
+    
+            var marker_b0a001301afa752d79724c648c9cedd3 = L.marker(
+                [22.5726, 88.3639],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_42c2eef9867b31076a0d35548c7f0f17 = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #ecc94b;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Kolkata: 31.8%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_b0a001301afa752d79724c648c9cedd3.setIcon(div_icon_42c2eef9867b31076a0d35548c7f0f17);
+            
+    
+            var circle_marker_f68530150571fb2fb66b677ad5e1f96d = L.circleMarker(
+                [23.0225, 72.5714],
+                {"bubblingMouseEvents": true, "color": "#48bb78", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#48bb78", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_40dfd45f0771dd1f7f630d47d3147731 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ac444b1f986ccad5cc83d81c2baa46f9 = $(`<div id="html_ac444b1f986ccad5cc83d81c2baa46f9" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Ahmedabad</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 13.8%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 25 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 29 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_40dfd45f0771dd1f7f630d47d3147731.setContent(html_ac444b1f986ccad5cc83d81c2baa46f9);
+            
+        
+
+        circle_marker_f68530150571fb2fb66b677ad5e1f96d.bindPopup(popup_40dfd45f0771dd1f7f630d47d3147731)
+        ;
+
+        
+    
+    
+            var marker_6ef2cbc84a9ea449034e398fae2e681b = L.marker(
+                [23.0225, 72.5714],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_768e1807a3cfeb121689ceef6b2afc0b = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #48bb78;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Ahmedabad: 13.8%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_6ef2cbc84a9ea449034e398fae2e681b.setIcon(div_icon_768e1807a3cfeb121689ceef6b2afc0b);
+            
+    
+            var circle_marker_c06f0855faecf6e5d4e92c950c47d557 = L.circleMarker(
+                [26.9124, 75.7873],
+                {"bubblingMouseEvents": true, "color": "#48bb78", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#48bb78", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_913c685c5d273df98ef39309fe0ed7d1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b585b51ae288bdd36a2844ce659391aa = $(`<div id="html_b585b51ae288bdd36a2844ce659391aa" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Jaipur</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 0.0%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 52 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 52 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_913c685c5d273df98ef39309fe0ed7d1.setContent(html_b585b51ae288bdd36a2844ce659391aa);
+            
+        
+
+        circle_marker_c06f0855faecf6e5d4e92c950c47d557.bindPopup(popup_913c685c5d273df98ef39309fe0ed7d1)
+        ;
+
+        
+    
+    
+            var marker_140149b1b47cbc9982fc6eab0faa8008 = L.marker(
+                [26.9124, 75.7873],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_1f2c09ad0f44820c16ea87befe300deb = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #48bb78;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Jaipur: 0.0%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_140149b1b47cbc9982fc6eab0faa8008.setIcon(div_icon_1f2c09ad0f44820c16ea87befe300deb);
+            
+    
+            var circle_marker_bac3d6fcbde197c6b5df824e4614ab63 = L.circleMarker(
+                [26.8467, 80.9462],
+                {"bubblingMouseEvents": true, "color": "#ecc94b", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#ecc94b", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9, "stroke": true, "weight": 2}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+        var popup_2d70dd23f596c51090f658bc63e35939 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9b6235df78db3e19e652861d089958a3 = $(`<div id="html_9b6235df78db3e19e652861d089958a3" style="width: 100.0%; height: 100.0%;">     <div style='font-family: Arial; padding: 12px; min-width: 200px;'>         <h4 style='margin: 0 0 10px 0; color: #2d3748;'>Lucknow</h4>         <p style='margin: 5px 0;'><strong>🚦 Congestion:</strong> 30.0%</p>         <p style='margin: 5px 0;'><strong>📊 Source:</strong> TomTom Traffic API</p>     <p style='margin: 5px 0;'><strong>🚗 Current Speed:</strong> 21 km/h</p><p style='margin: 5px 0;'><strong>⚡ Free Flow:</strong> 30 km/h</p><p style='margin: 5px 0; font-size: 0.85em; color: #718096;'><strong>⏰ Updated:</strong> 15:52</p></div></div>`)[0];
+                popup_2d70dd23f596c51090f658bc63e35939.setContent(html_9b6235df78db3e19e652861d089958a3);
+            
+        
+
+        circle_marker_bac3d6fcbde197c6b5df824e4614ab63.bindPopup(popup_2d70dd23f596c51090f658bc63e35939)
+        ;
+
+        
+    
+    
+            var marker_8bffe0351172611e7e069b3cd2d58015 = L.marker(
+                [26.8467, 80.9462],
+                {
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var div_icon_e914365debde0e0e15d8360bce19578d = L.divIcon({
+  "html": "\n            \u003cdiv style=\"\n                font-size: 11px;\n                font-weight: 700;\n                color: #2d3748;\n                background: white;\n                padding: 6px 12px;\n                border-radius: 12px;\n                border: 2px solid #ecc94b;\n                box-shadow: 0 2px 8px rgba(0,0,0,0.2);\n                white-space: nowrap;\n            \"\u003e\n                Lucknow: 30.0%\n            \u003c/div\u003e\n            ",
+  "className": "empty",
+});
+        
+    
+                marker_8bffe0351172611e7e069b3cd2d58015.setIcon(div_icon_e914365debde0e0e15d8360bce19578d);
+            
+    
+            var heat_map_75a778265f04f3768169b3bbea10056f = L.heatLayer(
+                [[19.076, 72.8777, 0.474], [28.6139, 77.209, 0.08], [12.9716, 77.5946, 0.26899999999999996], [13.0827, 80.2707, 0.375], [18.5204, 73.8567, 0.2], [17.385, 78.4867, 0.321], [22.5726, 88.3639, 0.318], [23.0225, 72.5714, 0.138], [26.9124, 75.7873, 0.0], [26.8467, 80.9462, 0.3]],
+                {
+  "minOpacity": 0.4,
+  "maxZoom": 18,
+  "radius": 25,
+  "blur": 18,
+}
+            );
+        
+    
+            heat_map_75a778265f04f3768169b3bbea10056f.addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+        
+    
+            var layer_control_e423f81ef52ee46893b5aed3df7c4a9a_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_4bda8582a6cb2d6d5bbd589507dca57c,
+                },
+                overlays :  {
+                    "Traffic Heatmap" : heat_map_75a778265f04f3768169b3bbea10056f,
+                },
+            };
+            let layer_control_e423f81ef52ee46893b5aed3df7c4a9a = L.control.layers(
+                layer_control_e423f81ef52ee46893b5aed3df7c4a9a_layers.base_layers,
+                layer_control_e423f81ef52ee46893b5aed3df7c4a9a_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_3acf98c3dea28a2f45f421560fd44a80);
+
+        
+</script>
+</html>
